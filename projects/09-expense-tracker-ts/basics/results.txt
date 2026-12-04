@@ -1,0 +1,8 @@
+basics exit 0
+mistakes.ts(2,1): error TS2322: Type 'string' is not assignable to type 'number'.
+mistakes.ts(5,6): error TS2339: Property 'email' does not exist on type '{ name: string; age?: number | undefined; }'.
+mistakes.ts(10,8): error TS2345: Argument of type 'string' is not assignable to parameter of type 'number'.
+mistakes.ts(13,1): error TS2322: Type '"pending"' is not assignable to type '"paid" | "unpaid"'.
+mistakes exit 1
+node run:
+Lahore 9.99 false 120 { name: 'Ana' } 117 unpaid 9.99 Ana

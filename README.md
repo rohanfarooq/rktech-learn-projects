@@ -20,6 +20,7 @@ One complete app per video, in the order they go live.
 | [Build a Personal Portfolio Website with HTML, CSS & JavaScript (Free Hosting) | Beginner Project](https://youtu.be/DQO8V9FCxyw) | Fri Nov 13, 2026, 7:00 PM PKT | Live | [`projects/06-portfolio`](projects/06-portfolio/) |
 | [Build a Pomodoro Timer with JavaScript (Start, Pause, Sound & Notifications) | Beginner Project](https://youtu.be/9no6G4yB_Tw) | Mon Nov 16, 2026, 7:00 PM PKT | Live | [`projects/07-pomodoro-timer`](projects/07-pomodoro-timer/) |
 | [Build a Full-Stack Notes App with React + Supabase (Login & Database) | Beginner Project](https://youtu.be/lme8CzPdWd4) | Wed Nov 18, 2026, 7:00 PM PKT | Live | [`projects/08-fullstack-notes`](projects/08-fullstack-notes/) |
+| [Build an Expense Tracker with React + TypeScript (Full Course)](https://youtu.be/exzwMVFBC20) | Fri Dec 4, 2026, 7:00 PM PKT | Live | [`projects/09-expense-tracker-ts`](projects/09-expense-tracker-ts/) |
 
 ## Advanced React projects
 
@@ -61,8 +62,8 @@ One tip from a project, in the order they go live. Each folder has the bug, the 
 
 ## Status
 
-- **Live** — already public on the channel, or set to go live at or before Thursday Nov 19, 2026, 5:00 PM PKT.
-- **Scheduled** — uploaded and set to go live after Thursday Nov 19, 2026, 5:00 PM PKT.
+- **Live** — already public on the channel, or set to go live at or before Friday Dec 4, 2026, 7:00 PM PKT.
+- **Scheduled** — uploaded and set to go live after Friday Dec 4, 2026, 7:00 PM PKT.
 
 Times are in Pakistan Standard Time (PKT, UTC+5).
 
