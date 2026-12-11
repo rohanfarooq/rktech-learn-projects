@@ -22,6 +22,7 @@ One complete app per video, in the order they go live.
 | [Build a Full-Stack Notes App with React + Supabase (Login & Database) | Beginner Project](https://youtu.be/lme8CzPdWd4) | Wed Nov 18, 2026, 7:00 PM PKT | Live | [`projects/08-fullstack-notes`](projects/08-fullstack-notes/) |
 | [Build an Expense Tracker with React + TypeScript (Full Course)](https://youtu.be/exzwMVFBC20) | Fri Dec 4, 2026, 7:00 PM PKT | Live | [`projects/09-expense-tracker-ts`](projects/09-expense-tracker-ts/) |
 | [Build a Job Board with React + Supabase: Login, Search, Saved Jobs](https://youtu.be/4wcc70SQ3j8) | Wed Dec 9, 2026, 7:00 PM PKT | Live | [`projects/11-job-board`](projects/11-job-board/) |
+| [Learn JavaScript by Building 5 Mini Projects (Beginner Course)](https://youtu.be/GL853tTXkwI) | Fri Dec 11, 2026, 7:00 PM PKT | Live | [`projects/12-js-5-mini-projects`](projects/12-js-5-mini-projects/) |
 
 ## Advanced React projects
 

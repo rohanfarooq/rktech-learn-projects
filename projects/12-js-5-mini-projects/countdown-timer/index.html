@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Countdown Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Countdown Timer</h1>
+    <label for="minutes">Minutes</label>
+    <input id="minutes" type="number" min="1" max="999" value="5">
+    <div id="display">05:00</div>
+    <p id="ends-at"></p>
+    <div class="buttons">
+      <button id="start">Start</button>
+      <button id="pause">Pause</button>
+      <button id="reset">Reset</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
