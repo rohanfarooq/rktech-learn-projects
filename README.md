@@ -23,6 +23,8 @@ One complete app per video, in the order they go live.
 | [Build an Expense Tracker with React + TypeScript (Full Course)](https://youtu.be/exzwMVFBC20) | Fri Dec 4, 2026, 7:00 PM PKT | Live | [`projects/09-expense-tracker-ts`](projects/09-expense-tracker-ts/) |
 | [Build a Job Board with React + Supabase: Login, Search, Saved Jobs](https://youtu.be/4wcc70SQ3j8) | Wed Dec 9, 2026, 7:00 PM PKT | Live | [`projects/11-job-board`](projects/11-job-board/) |
 | [Learn JavaScript by Building 5 Mini Projects (Beginner Course)](https://youtu.be/GL853tTXkwI) | Fri Dec 11, 2026, 7:00 PM PKT | Live | [`projects/12-js-5-mini-projects`](projects/12-js-5-mini-projects/) |
+| [Build Your First SaaS with Next.js 16: Login, Postgres & Stripe](https://youtu.be/PXN-D8KpNMM) | Mon Dec 14, 2026, 7:00 PM PKT | Live | [`projects/13-saas-starter`](projects/13-saas-starter/) |
+| [Build Your First SaaS with Next.js 16: Login, Postgres & Stripe](https://youtu.be/PXN-D8KpNMM) | Mon Dec 14, 2026, 7:00 PM PKT | Live | [`projects/13-saas-starter`](projects/13-saas-starter/) |
 
 ## Advanced React projects
 
