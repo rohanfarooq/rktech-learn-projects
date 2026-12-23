@@ -25,6 +25,7 @@ One complete app per video, in the order they go live.
 | [Learn JavaScript by Building 5 Mini Projects (Beginner Course)](https://youtu.be/GL853tTXkwI) | Fri Dec 11, 2026, 7:00 PM PKT | Live | [`projects/12-js-5-mini-projects`](projects/12-js-5-mini-projects/) |
 | [Build Your First SaaS with Next.js 16: Login, Postgres & Stripe](https://youtu.be/PXN-D8KpNMM) | Mon Dec 14, 2026, 7:00 PM PKT | Live | [`projects/13-saas-starter`](projects/13-saas-starter/) |
 | [Build a Secure REST API with Node.js, Express & Postgres](https://youtu.be/0CweQ_A670E) | Fri Dec 18, 2026, 7:00 PM PKT | Live | [`projects/14-secure-rest-api`](projects/14-secure-rest-api/) |
+| [Build a Trello-Style Kanban Board with React + Supabase](https://youtu.be/2miC_Tw835w) | Wed Dec 23, 2026, 7:00 PM PKT | Live | [`projects/15-kanban-board`](projects/15-kanban-board/) |
 
 ## Advanced React projects
 
